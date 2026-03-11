@@ -1,0 +1,20 @@
+{
+  "name": "Example Business",
+  "slug": "example",
+  "locationId": "your-location-id",
+  "pitEnvVar": "GHL_EXAMPLE_PIT",
+  "companyId": "",
+  "phone": "+1XXXXXXXXXX",
+  "website": "https://example.com",
+  "address": {
+    "addressLine1": "123 Main St",
+    "city": "Anytown",
+    "state": "MT",
+    "postalCode": "59000",
+    "countryCode": "US"
+  },
+  "logoUrl": "",
+  "users": [],
+  "pipelines": [],
+  "customFields": []
+}

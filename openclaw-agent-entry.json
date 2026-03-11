@@ -1,0 +1,7 @@
+{
+  "_comment": "Add this object to the 'agents.agents' array in ~/.openclaw/openclaw.json",
+  "id": "gary",
+  "name": "Gary",
+  "workspace": "~/.openclaw/workspace-ghl",
+  "model": "anthropic/claude-sonnet-4-6"
+}
